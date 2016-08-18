@@ -1,0 +1,1 @@
+Essa pagina foi criada para exercitar as linguagens de programação que apredir sem um uso especifico.
